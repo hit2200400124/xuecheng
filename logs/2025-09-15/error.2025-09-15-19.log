@@ -1,0 +1,30 @@
+2025-09-15 19:54:03,657 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+

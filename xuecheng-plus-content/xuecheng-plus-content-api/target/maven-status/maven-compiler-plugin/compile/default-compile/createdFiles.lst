@@ -1,0 +1,12 @@
+com\xuecheng\ContentApiApplication.class
+com\xuecheng\content\api\CourseOpenController.class
+com\xuecheng\content\api\CourseTeacherController.class
+com\xuecheng\content\util\SecurityUtil$XcUser.class
+com\xuecheng\content\api\TeachplanController.class
+com\xuecheng\content\config\ResouceServerConfig.class
+com\xuecheng\content\api\FreemarkerController.class
+com\xuecheng\content\api\CourseBaseInfoController.class
+com\xuecheng\content\config\TokenConfig.class
+com\xuecheng\content\api\CoursePublishController.class
+com\xuecheng\content\util\SecurityUtil.class
+com\xuecheng\content\api\CourseCategoryController.class

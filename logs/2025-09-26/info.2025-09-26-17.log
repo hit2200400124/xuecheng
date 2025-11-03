@@ -1,0 +1,12 @@
+2025-09-27 15:36:49,567 WARN [Thread-24][NotifyCenter.java:145] - [NotifyCenter] Start destroying Publisher
+2025-09-27 15:36:49,567 WARN [Thread-18][HttpClientBeanHolder.java:108] - [HttpClientBeanHolder] Start destroying common HttpClient
+2025-09-27 15:36:49,567 WARN [Thread-24][NotifyCenter.java:145] - [NotifyCenter] Start destroying Publisher
+2025-09-27 15:36:49,567 WARN [Thread-18][HttpClientBeanHolder.java:108] - [HttpClientBeanHolder] Start destroying common HttpClient
+2025-09-27 15:36:49,922 WARN [Thread-24][NotifyCenter.java:162] - [NotifyCenter] Destruction of the end
+2025-09-27 15:36:49,922 WARN [Thread-24][NotifyCenter.java:162] - [NotifyCenter] Destruction of the end
+2025-09-27 15:36:49,923 WARN [Thread-18][HttpClientBeanHolder.java:114] - [HttpClientBeanHolder] Destruction of the end
+2025-09-27 15:36:49,923 WARN [Thread-18][HttpClientBeanHolder.java:114] - [HttpClientBeanHolder] Destruction of the end
+2025-09-27 15:36:50,272 INFO [SpringContextShutdownHook][ExecutorConfigurationSupport.java:218] - Shutting down ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-09-27 15:36:50,272 INFO [SpringContextShutdownHook][ExecutorConfigurationSupport.java:218] - Shutting down ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-09-27 15:36:50,275 INFO [SpringContextShutdownHook][NacosServiceRegistry.java:94] - De-registering from Nacos Server now...
+2025-09-27 15:36:50,275 INFO [SpringContextShutdownHook][NacosServiceRegistry.java:94] - De-registering from Nacos Server now...

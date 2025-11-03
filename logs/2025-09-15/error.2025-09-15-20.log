@@ -1,0 +1,135 @@
+2025-09-15 20:09:44,007 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+
+2025-09-15 20:10:02,811 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    'net.sf.jsqlparser.schema.Column net.sf.jsqlparser.schema.Column.withColumnName(java.lang.String)'
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+
+2025-09-15 20:11:26,390 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    'net.sf.jsqlparser.schema.Column net.sf.jsqlparser.schema.Column.withColumnName(java.lang.String)'
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+
+2025-09-15 20:12:12,123 ERROR [main][SpringApplication.java:837] - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mybatisPlusInterceptor' defined in class path resource [com/xuecheng/content/config/MybatisPlusConfig.class]: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor]: Factory method 'mybatisPlusInterceptor' threw exception; nested exception is java.lang.NoClassDefFoundError: net/sf/jsqlparser/expression/Expression
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:485)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1336)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1176)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:556)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:516)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:897)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:879)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:551)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:758)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:750)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:405)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1237)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1226)
+	at com.xuecheng.ContentApiApplication.main(ContentApiApplication.java:12)
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor]: Factory method 'mybatisPlusInterceptor' threw exception; nested exception is java.lang.NoClassDefFoundError: net/sf/jsqlparser/expression/Expression
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:185)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:652)
+	... 20 more
+Caused by: java.lang.NoClassDefFoundError: net/sf/jsqlparser/expression/Expression
+	at com.xuecheng.content.config.MybatisPlusConfig.mybatisPlusInterceptor(MybatisPlusConfig.java:25)
+	at com.xuecheng.content.config.MybatisPlusConfig$$EnhancerBySpringCGLIB$$4174e10f.CGLIB$mybatisPlusInterceptor$0(<generated>)
+	at com.xuecheng.content.config.MybatisPlusConfig$$EnhancerBySpringCGLIB$$4174e10f$$FastClassBySpringCGLIB$$d591ca6d.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:244)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:331)
+	at com.xuecheng.content.config.MybatisPlusConfig$$EnhancerBySpringCGLIB$$4174e10f.mybatisPlusInterceptor(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	... 21 more
+Caused by: java.lang.ClassNotFoundException: net.sf.jsqlparser.expression.Expression
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+	... 32 more

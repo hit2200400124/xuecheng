@@ -1,0 +1,116 @@
+2025-09-15 19:54:02,893 DEBUG [background-preinit][LoggerProviders.java:152] - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2025-09-15 19:54:02,893 DEBUG [background-preinit][LoggerProviders.java:152] - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2025-09-15 19:54:02,901 INFO [background-preinit][Version.java:21] - HV000001: Hibernate Validator 6.1.6.Final
+2025-09-15 19:54:02,901 INFO [background-preinit][Version.java:21] - HV000001: Hibernate Validator 6.1.6.Final
+2025-09-15 19:54:02,905 DEBUG [background-preinit][ValidationXmlParser.java:120] - Trying to load META-INF/validation.xml for XML based Validator configuration.
+2025-09-15 19:54:02,905 DEBUG [background-preinit][ValidationXmlParser.java:120] - Trying to load META-INF/validation.xml for XML based Validator configuration.
+2025-09-15 19:54:02,910 DEBUG [background-preinit][ResourceLoaderHelper.java:60] - Trying to load META-INF/validation.xml via TCCL
+2025-09-15 19:54:02,910 DEBUG [background-preinit][ResourceLoaderHelper.java:60] - Trying to load META-INF/validation.xml via TCCL
+2025-09-15 19:54:02,911 DEBUG [background-preinit][ResourceLoaderHelper.java:66] - Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+2025-09-15 19:54:02,911 DEBUG [background-preinit][ResourceLoaderHelper.java:66] - Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+2025-09-15 19:54:02,911 DEBUG [background-preinit][ValidationXmlParser.java:127] - No META-INF/validation.xml found. Using annotation based configuration only.
+2025-09-15 19:54:02,911 DEBUG [background-preinit][ValidationXmlParser.java:127] - No META-INF/validation.xml found. Using annotation based configuration only.
+2025-09-15 19:54:02,913 DEBUG [background-preinit][TraversableResolvers.java:60] - Cannot find javax.persistence.Persistence on classpath. Assuming non JPA 2 environment. All properties will per default be traversable.
+2025-09-15 19:54:02,913 DEBUG [background-preinit][TraversableResolvers.java:60] - Cannot find javax.persistence.Persistence on classpath. Assuming non JPA 2 environment. All properties will per default be traversable.
+2025-09-15 19:54:02,927 DEBUG [background-preinit][ResourceBundleMessageInterpolator.java:172] - Loaded expression factory via original TCCL
+2025-09-15 19:54:02,927 DEBUG [background-preinit][ResourceBundleMessageInterpolator.java:172] - Loaded expression factory via original TCCL
+2025-09-15 19:54:03,023 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:300] - HV000252: Using org.hibernate.validator.internal.engine.DefaultPropertyNodeNameProvider as property node name provider.
+2025-09-15 19:54:03,023 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:300] - HV000252: Using org.hibernate.validator.internal.engine.DefaultPropertyNodeNameProvider as property node name provider.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:375] - HV000234: Using org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator as ValidatorFactory-scoped message interpolator.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:375] - HV000234: Using org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator as ValidatorFactory-scoped message interpolator.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:376] - HV000234: Using org.hibernate.validator.internal.engine.resolver.TraverseAllTraversableResolver as ValidatorFactory-scoped traversable resolver.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:376] - HV000234: Using org.hibernate.validator.internal.engine.resolver.TraverseAllTraversableResolver as ValidatorFactory-scoped traversable resolver.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:377] - HV000234: Using org.hibernate.validator.internal.util.ExecutableParameterNameProvider as ValidatorFactory-scoped parameter name provider.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:377] - HV000234: Using org.hibernate.validator.internal.util.ExecutableParameterNameProvider as ValidatorFactory-scoped parameter name provider.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:378] - HV000234: Using org.hibernate.validator.internal.engine.DefaultClockProvider as ValidatorFactory-scoped clock provider.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:378] - HV000234: Using org.hibernate.validator.internal.engine.DefaultClockProvider as ValidatorFactory-scoped clock provider.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:379] - HV000234: Using org.hibernate.validator.internal.engine.scripting.DefaultScriptEvaluatorFactory as ValidatorFactory-scoped script evaluator factory.
+2025-09-15 19:54:03,026 DEBUG [background-preinit][ValidatorFactoryConfigurationHelper.java:379] - HV000234: Using org.hibernate.validator.internal.engine.scripting.DefaultScriptEvaluatorFactory as ValidatorFactory-scoped script evaluator factory.
+2025-09-15 19:54:03,134 INFO [main][SpringApplication.java:651] - No active profile set, falling back to default profiles: default
+2025-09-15 19:54:03,134 INFO [main][SpringApplication.java:651] - No active profile set, falling back to default profiles: default
+2025-09-15 19:54:03,382 DEBUG [main][LogFactory.java:105] - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-09-15 19:54:03,382 DEBUG [main][LogFactory.java:105] - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-09-15 19:54:03,418 INFO [main][GenericScope.java:295] - BeanFactory id=30b76f17-25c1-3ccb-8028-2559543f869d
+2025-09-15 19:54:03,418 INFO [main][GenericScope.java:295] - BeanFactory id=30b76f17-25c1-3ccb-8028-2559543f869d
+2025-09-15 19:54:03,545 INFO [main][TomcatWebServer.java:108] - Tomcat initialized with port(s): 8080 (http)
+2025-09-15 19:54:03,545 INFO [main][TomcatWebServer.java:108] - Tomcat initialized with port(s): 8080 (http)
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Starting service [Tomcat]
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Starting service [Tomcat]
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-09-15 19:54:03,550 INFO [main][DirectJDKLog.java:173] - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-09-15 19:54:03,611 INFO [main][DirectJDKLog.java:173] - Initializing Spring embedded WebApplicationContext
+2025-09-15 19:54:03,611 INFO [main][DirectJDKLog.java:173] - Initializing Spring embedded WebApplicationContext
+2025-09-15 19:54:03,611 INFO [main][ServletWebServerApplicationContext.java:285] - Root WebApplicationContext: initialization completed in 471 ms
+2025-09-15 19:54:03,611 INFO [main][ServletWebServerApplicationContext.java:285] - Root WebApplicationContext: initialization completed in 471 ms
+2025-09-15 19:54:03,642 WARN [main][AbstractApplicationContext.java:559] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mybatisPlusInterceptor' defined in class path resource [com/xuecheng/content/config/MybatisPlusConfig.class]: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor]: Factory method 'mybatisPlusInterceptor' threw exception; nested exception is java.lang.NoSuchMethodError: net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+2025-09-15 19:54:03,642 WARN [main][AbstractApplicationContext.java:559] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mybatisPlusInterceptor' defined in class path resource [com/xuecheng/content/config/MybatisPlusConfig.class]: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor]: Factory method 'mybatisPlusInterceptor' threw exception; nested exception is java.lang.NoSuchMethodError: net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+2025-09-15 19:54:03,643 INFO [main][DirectJDKLog.java:173] - Stopping service [Tomcat]
+2025-09-15 19:54:03,643 INFO [main][DirectJDKLog.java:173] - Stopping service [Tomcat]
+2025-09-15 19:54:03,652 INFO [main][ConditionEvaluationReportLoggingListener.java:136] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-09-15 19:54:03,652 INFO [main][ConditionEvaluationReportLoggingListener.java:136] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-09-15 19:54:03,657 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+
+2025-09-15 19:54:03,657 ERROR [main][LoggingFailureAnalysisReporter.java:40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor.<clinit>(PaginationInnerInterceptor.java:70)
+
+The following method did not exist:
+
+    net.sf.jsqlparser.schema.Column.withColumnName(Ljava/lang/String;)Lnet/sf/jsqlparser/schema/Column;
+
+The method's class, net.sf.jsqlparser.schema.Column, is available from the following locations:
+
+    jar:file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar!/net/sf/jsqlparser/schema/Column.class
+
+The class hierarchy was loaded from the following locations:
+
+    net.sf.jsqlparser.schema.Column: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+    net.sf.jsqlparser.parser.ASTNodeAccessImpl: file:/C:/Users/16652/.m2/repository/com/github/jsqlparser/jsqlparser/3.2/jsqlparser-3.2.jar
+
+
+Action:
+
+Correct the classpath of your application so that it contains a single, compatible version of net.sf.jsqlparser.schema.Column
+

@@ -1,0 +1,5 @@
+com\xuecheng\config\RestErrorResponse.class
+com\xuecheng\config\GatewayAuthFilter.class
+com\xuecheng\GatewayApplication.class
+com\xuecheng\config\TokenConfig.class
+com\xuecheng\config\SecurityConfig.class

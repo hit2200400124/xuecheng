@@ -1,0 +1,8 @@
+2025-10-23 16:00:00,399 INFO [Thread-64][SampleJob.java:38] - 分片参数：当前分片序号 = 0, 总分片数 = 1
+2025-10-23 16:00:00,404 INFO [Thread-64][SampleJob.java:39] - 开始执行第0批任务
+2025-10-23 16:00:00,399 INFO [Thread-64][SampleJob.java:38] - 分片参数：当前分片序号 = 0, 总分片数 = 1
+2025-10-23 16:00:00,404 INFO [Thread-64][SampleJob.java:39] - 开始执行第0批任务
+2025-10-23 16:00:00,404 DEBUG [Thread-64][TriggerCallbackThread.java:40] - >>>>>>>>>>> xxl-job, push callback request, logId:14923
+2025-10-23 16:00:00,404 DEBUG [Thread-64][TriggerCallbackThread.java:40] - >>>>>>>>>>> xxl-job, push callback request, logId:14923
+2025-10-23 16:00:01,865 DEBUG [com.alibaba.nacos.naming.failover][FailoverReactor.java:147] - failover switch is not found, failover00-00---000-VIPSRV_FAILOVER_SWITCH-000---00-00
+2025-10-23 16:00:01,865 DEBUG [com.alibaba.nacos.naming.failover][FailoverReactor.java:147] - failover switch is not found, failover00-00---000-VIPSRV_FAILOVER_SWITCH-000---00-00

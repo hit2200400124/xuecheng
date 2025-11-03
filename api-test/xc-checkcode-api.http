@@ -1,0 +1,7 @@
+### 申请验证码
+#POST {{checkcode_host}}/checkcode/pic
+
+### 校验验证码
+#POST {{checkcode_host}}/checkcode/verify?key=checkcode:a7106ebc119b4c408b33cb22fa27d05a&code=WDZK
+
+POST 124.70.10.179:63075/checkcode/pic
